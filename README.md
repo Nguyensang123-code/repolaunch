@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.svg" alt="RepoLaunch Studio Banner" width="100%" />
+</p>
+
 # ⚡ RepoLaunch
 
 > **Turn any public GitHub repository URL into a high-converting product landing page (`index.html`) and synchronized README / social launch banners (`banner.png`) in seconds.**

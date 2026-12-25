@@ -3,8 +3,8 @@ import type { BannerSpec, ProState, ThemeConfig } from './types';
 
 export const PRO_CONFIG = {
   priceUsd: 19,
-  // Creator monetization config: replace checkoutUrl with your Gumroad / Lemon Squeezy link
-  checkoutUrl: 'https://gumroad.com',
+  // Creator monetization config: connected to official Gumroad storefront
+  checkoutUrl: 'https://sangster343.gumroad.com/l/ncnhde',
   gumroadProductId: ''
 };
 
