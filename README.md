@@ -47,7 +47,7 @@ RepoLaunch ships with an **Open-Core** structure out of the box:
 | Tier | Included Features |
 | :--- | :--- |
 | **Free (MIT Core)** | `Developer Dark` & `Minimal Light` themes, live inline editor, standalone `index.html` export, and `1280×640` GitHub README banner PNG export. |
-| **Pro Unlock ($19)** | `SaaS Emerald`, `Cyber Neon`, `Terminal Hacker`, and `Editorial Warm` themes, white-label export (removes `"Built with RepoLaunch"` footer), and 1-click **Multi-Size Launch Pack** (GitHub + Product Hunt + X/Twitter). |
+| **Pro Unlock ($9 Launch Special)** | `SaaS Emerald`, `Cyber Neon`, `Terminal Hacker`, and `Editorial Warm` themes, white-label export (removes `"Built with RepoLaunch"` footer), and 1-click **Multi-Size Launch Pack** (GitHub + Product Hunt + X/Twitter). |
 
 ### Configuring Your Own Storefront (Gumroad / Lemon Squeezy)
 
@@ -55,7 +55,7 @@ Edit [`src/core/pro.ts`](./src/core/pro.ts) to connect your own checkout link an
 
 ```ts
 export const PRO_CONFIG = {
-  priceUsd: 19,
+  priceUsd: 9,
   checkoutUrl: 'https://your-store.gumroad.com/l/repolaunch-pro',
   gumroadProductId: '' // Optional: set Gumroad product_id for online API verification
 };

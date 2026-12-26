@@ -37,7 +37,7 @@ describe('Open-Core Pro feature gates', () => {
   const proState: ProState = { unlocked: true, licenseKey: 'RL-PRO-2026-ABCD-9999' };
 
   it('restricts Pro themes, watermark removal, and social pack for Free users', () => {
-    expect(PRO_CONFIG.priceUsd).toBe(19);
+    expect(PRO_CONFIG.priceUsd).toBe(9);
     expect(canUseTheme(getThemeById('dev-dark'), freeState)).toBe(true);
     expect(canUseTheme(getThemeById('cyber-neon'), freeState)).toBe(false);
     expect(canRemoveWatermark(freeState)).toBe(false);

@@ -63,7 +63,7 @@ describe('mountStudioApp interactive studio', () => {
     expect(iframe.srcdoc).toContain('SuperMagic SDK');
   });
 
-  it('gates Pro themes behind the $19 upgrade dialog and unlocks Pro features with a valid key', async () => {
+  it('gates Pro themes behind the $9 upgrade dialog and unlocks Pro features with a valid key', async () => {
     const root = document.getElementById('app')!;
     mountStudioApp(root);
 
@@ -72,7 +72,7 @@ describe('mountStudioApp interactive studio', () => {
 
     neonBtn.click();
     expect(proDialog.hasAttribute('open')).toBe(true);
-    expect(proDialog.textContent).toContain('$19');
+    expect(proDialog.textContent).toContain('$9');
 
     const keyInput = proDialog.querySelector<HTMLInputElement>('[data-role="license-input"]')!;
     const activateForm = proDialog.querySelector<HTMLFormElement>('[data-role="license-form"]')!;
