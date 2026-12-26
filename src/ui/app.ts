@@ -144,6 +144,12 @@ export function mountStudioApp(root: HTMLElement): void {
         <button type="button" class="preset-chip" data-preset="repolaunch">Nguyensang123-code/repolaunch</button>
         <button type="button" class="preset-chip" data-preset="bolt-cli">acme-labs/bolt-cli</button>
         <button type="button" class="preset-chip" data-preset="neural-rag">open-ai-stack/neural-rag</button>
+        <a
+          href="https://nguyensang123-code.github.io/skillforge/"
+          target="_blank"
+          rel="noopener noreferrer"
+          style="color:#34d399; text-decoration:none; font-weight:600; margin-left:0.4rem;"
+        >⚒️ Need AI Coding Rules? Try SkillForge ↗</a>
         <span class="status-banner" data-role="status-msg" aria-live="polite">Ready</span>
       </div>
 

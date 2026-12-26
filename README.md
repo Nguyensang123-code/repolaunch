@@ -66,6 +66,10 @@ export const PRO_CONFIG = {
 - Strict HTML entity escaping and `http(s)` URL sanitization in generated landing pages to prevent XSS from untrusted repository metadata.
 - Accessible native `<dialog>` modals with light-dismiss support and zero external runtime framework bloat.
 
+## 🔗 Sister Project
+
+Want your AI coding agent (Claude Code, Cursor, Copilot, Codex, Antigravity) to write cleaner code? Scan your `package.json` and compile all 5 agent rule formats in seconds with **[SkillForge](https://nguyensang123-code.github.io/skillforge/)**.
+
 ## 📄 License
 
 MIT © [Nguyensang123-code](https://github.com/Nguyensang123-code)
